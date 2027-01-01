@@ -1,41 +1,38 @@
-<h1 align="center">Hi, I'm Kazbek 👋</h1>
+# Hi, I'm Kazbek 👋
 
-<p align="center">
-  Frontend Developer from Almaty 🇰🇿 <br/>
-  Learning <b>Go Backend</b> • Building with <b>AI & FinTech</b>
-</p>
+I'm a software developer from Kazakhstan focused on backend engineering, developer tools, and practical systems that connect software with the real world.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Frontend+Developer;Go+%26+Python+Backend;AI+%26+FinTech;Open+to+Hackathons" />
-</p>
+I work mainly with **Python, Go, TypeScript, FastAPI, Django, PostgreSQL, Docker, and Linux**. I enjoy building complete systems: from APIs and data models to web interfaces, automation, and deployment.
 
-## 🚀 About Me
+## Featured projects
 
-* 💻 React / Next.js / TypeScript
-* ⚙️ Go & Python Backend
-* 🗄️ PostgreSQL / Docker / Linux
-* 🤖 AI, FinTech & Automation
-* 🧠 Algorithms & Problem Solving
-* 🏆 Open to Hackathons
+### [Pixel Lane v2](https://github.com/RealKazbek/pixel-lane-v2)
+An intelligent urban-traffic research and digital-twin project focused on Almaty. It combines adaptive traffic-signal algorithms, SUMO/TraCI simulation, computer vision experiments, a FastAPI backend, and a 3D web interface.
 
-## 🛠 Tech Stack
+### [Kazbek Assistant](https://github.com/RealKazbek/assistant)
+A Telegram Business assistant with AI-powered replies, bounded conversation memory, knowledge retrieval, owner controls, and offline tests.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,go,python,postgres,docker,nginx,linux,git" />
-</p>
+### [TG Shop](https://github.com/RealKazbek/mg-market)
+A Telegram Mini App commerce demo with a FastAPI backend, React interfaces, order management, and payment integrations. See the repository for its authorship and licensing details.
 
-## 🧩 LeetCode
+## Technology
 
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/RealKazbek?theme=dark&font=Fira%20Code&ext=heatmap" />
-</p>
+- **Languages:** Python, Go, TypeScript, JavaScript
+- **Backend:** FastAPI, Django, REST APIs, WebSockets
+- **Data:** PostgreSQL, SQLite, SQL
+- **Infrastructure:** Docker, Linux, Nginx, GitHub Actions
+- **Frontend:** React, Next.js
 
-## 🔥 Current Focus
+## Current focus
 
-`Go Backend` • `Python` • `REST API` • `AI` • `FinTech` • `Algorithms`
+- Becoming a stronger backend engineer with Go and Python
+- Improving algorithms, testing, and system design
+- Building maintainable open-source software and clear contributor workflows
+
+## Open source
+
+I welcome thoughtful bug reports, technical feedback, and contributions to my public projects. Please check each repository's contribution guide and license before reusing code.
 
 ---
 
-<p align="center">
-  <b>Building • Learning • Improving 🚀</b>
-</p>
+[GitHub repositories](https://github.com/RealKazbek?tab=repositories)
