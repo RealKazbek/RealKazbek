@@ -12,9 +12,6 @@ An intelligent urban-traffic research and digital-twin project focused on Almaty
 ### [Kazbek Assistant](https://github.com/RealKazbek/assistant)
 A Telegram Business assistant with AI-powered replies, bounded conversation memory, knowledge retrieval, owner controls, and offline tests.
 
-### [TG Shop](https://github.com/RealKazbek/mg-market)
-A Telegram Mini App commerce demo with a FastAPI backend, React interfaces, order management, and payment integrations. See the repository for its authorship and licensing details.
-
 ## Technology
 
 - **Languages:** Python, Go, TypeScript, JavaScript
